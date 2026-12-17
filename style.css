@@ -1,0 +1,16 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #e9eef6; color: #172038; font: 1rem/1.5 system-ui, sans-serif; padding: 1.5rem 1rem; }
+main { max-width: 640px; margin: 0 auto; }
+h1 { font-size: 2.2rem; margin-bottom: 1.25rem; }
+label { display: block; font-weight: 700; margin-bottom: .3rem; }
+.row, .filters, li { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+input[type="text"] { flex: 1; min-width: 0; font: inherit; padding: .6rem .8rem; border: 2px solid #9aa8c3; border-radius: 8px; }
+button { font: inherit; padding: .55rem .9rem; border: 2px solid #2f48a8; border-radius: 8px; background: #fff; color: #2f48a8; cursor: pointer; }
+button[type="submit"], button[aria-pressed="true"] { background: #2f48a8; color: #fff; }
+:focus-visible { outline: 3px solid #d97a00; outline-offset: 2px; }
+.filters { margin: 1.25rem 0 .75rem; }
+ul { list-style: none; }
+li { background: #fff; border-radius: 10px; padding: .75rem; margin-top: .6rem; }
+li input[type="checkbox"] { width: 1.2rem; height: 1.2rem; }
+.title { flex: 1; min-width: 8rem; overflow-wrap: anywhere; }
+.done .title { text-decoration: line-through; color: #66708a; }
